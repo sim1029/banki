@@ -1,0 +1,208 @@
+{
+  "pairs": {
+    "milestone_10": [
+      {
+        "image": "IMG_5971.jpg",
+        "text": "10 cards already! Ba is looking for Chi 👀"
+      },
+      {
+        "image": "IMG_6031.jpg",
+        "text": "You have reached 10 cards! Ba inspection time"
+      },
+      {
+        "image": "IMG_6117.jpg",
+        "text": "10 cards down. Chi demands some pets"
+      },
+      {
+        "image": "IMG_6146.jpg",
+        "text": "You've hit 10 cards! Your skinwalker cat stares at you"
+      },
+      {
+        "image": "IMG_6150.jpg",
+        "text": "10 cards in. Check out our double loaf"
+      },
+      {
+        "image": "IMG_6153.jpg",
+        "text": "Double digits! Chi says it's almost time for vacation"
+      },
+      {
+        "image": "IMG_1442.jpg",
+        "text": "10 cards reached. Baby ba stikes a pose for you"
+      },
+      {
+        "image": "IMG_4180.jpg",
+        "text": "You made it to 10! But ba did not make it to the nightstand..."
+      },
+      {
+        "image": "IMG_4207.jpg",
+        "text": "10 cards studied. TB when Ba fit in a hand"
+      },
+      {
+        "image": "IMG_4270.jpg",
+        "text": "Already at 10 cards! Vampire Ba suckles"
+      }
+    ],
+    "milestone_25": [
+      { "image": "IMG_4283.jpg", "text": "25 cards! Chi hunts for Ba" },
+      {
+        "image": "IMG_4297.jpg",
+        "text": "Quarter century of cards. Ba caught a fish"
+      },
+      { "image": "IMG_4304.jpg", "text": "25 down! Basket buddies!" },
+      {
+        "image": "IMG_4308.jpg",
+        "text": "You've studied 25 cards. little chi wants to be doctor too"
+      },
+      {
+        "image": "IMG_4317.jpg",
+        "text": "25 cards in the books. Almost to nap time with Chi 😴"
+      }
+    ],
+    "milestone_50": [
+      {
+        "image": "IMG_4331.jpg",
+        "text": "50 cards! Ba has chi hostage for a nap"
+      },
+      {
+        "image": "IMG_4335.jpg",
+        "text": "Half a hundred cards. Ba thinks he is a pair of pants"
+      },
+      {
+        "image": "IMG_4341.jpg",
+        "text": "50 cards studied. Chi says you will be the best doctor"
+      },
+      {
+        "image": "IMG_4351.jpg",
+        "text": "50 cards done! Ba is upset insurance did not cover his Ozempic"
+      },
+      {
+        "image": "IMG_4373.jpg",
+        "text": "Fifty cards! Chi says hospital beds should be replaced with baskets"
+      }
+    ],
+    "milestone_100": [
+      {
+        "image": "IMG_4394.jpg",
+        "text": "100 cards. Ba and Chi want to help do some cards"
+      },
+      {
+        "image": "IMG_4417.jpg",
+        "text": "Triple digits! Time for a basket nap"
+      },
+      {
+        "image": "IMG_4420.jpg",
+        "text": "100 cards studied. Ba just found out he failed STEP"
+      },
+      {
+        "image": "IMG_4421.jpg",
+        "text": "You just hit 100 cards. Ba predending he knows what Hutchinson-Gilford Progeria Syndrome is"
+      },
+      {
+        "image": "IMG_4446.jpg",
+        "text": "100 cards in! this is worse than a visit to the Vet says Chi"
+      }
+    ],
+    "milestone_200": [
+      { "image": "IMG_4386.jpg", "text": "200 cards. Ba says no more ANKI" },
+      {
+        "image": "IMG_4461.jpg",
+        "text": "TWO HUNDRED CARDS. Chi scratches vigorously"
+      },
+      {
+        "image": "IMG_4478.jpg",
+        "text": "200 cards done. Can a cat be a doctor too chi wonders?"
+      },
+      {
+        "image": "IMG_4503.jpg",
+        "text": "You studied 200 cards. Chi asks when we get our degree?"
+      },
+      {
+        "image": "IMG_4520.jpg",
+        "text": "200 cards! Suprise Chi Attack"
+      }
+    ],
+    "session_end": [
+      {
+        "image": "IMG_4526.jpg",
+        "text": "Session done! {count} cards reviewed. Ba says yes it is naptime"
+      },
+      {
+        "image": "IMG_4546.jpg",
+        "text": "That's a wrap — {count} cards today. Finally some head scratchies"
+      },
+      {
+        "image": "IMG_4816.jpg",
+        "text": "{count} cards studied this session. Ba is wiped out from that one."
+      },
+      {
+        "image": "IMG_4847.jpg",
+        "text": "You finished! {count} cards down. Chi does a victory loaf"
+      },
+      {
+        "image": "IMG_4849.jpg",
+        "text": "Session complete — {count} cards. Chi does all the work Ba does all the nap"
+      }
+    ],
+    "leech": [
+      {
+        "image": "IMG_5005.jpg",
+        "text": "Oops, we missed one. Chi forgets things too don't worry"
+      },
+      {
+        "image": "IMG_5318.jpg",
+        "text": "A leech! Chi thinks she got that one right too"
+      },
+      {
+        "image": "IMG_5324.jpg",
+        "text": "That card's being stubborn. Ba will bite it for you"
+      },
+      {
+        "image": "IMG_5352.jpg",
+        "text": "Leech detected. Chi looking for BAAAAA"
+      },
+      {
+        "image": "IMG_5374.jpg",
+        "text": "We slipped on that one. Ba gives you side eye now"
+      },
+      {
+        "image": "IMG_5508.jpg",
+        "text": "That card keeps escaping. What if we went on vacation instead"
+      },
+      {
+        "image": "IMG_6053.jpg",
+        "text": "Leech alert! Ba and Chi caught red handed"
+      },
+      {
+        "image": "IMG_6070.jpg",
+        "text": "Oof that one's sticky. Chi caught robbing the sardines factory"
+      },
+      { "image": "IMG_6120.jpg", "text": "Another leech! WAAAAAAALLLLLT" },
+      {
+        "image": "IMG_8655.jpg",
+        "text": "That card said no. Ba pretending to be a gentleman"
+      }
+    ],
+    "due_high": [
+      {
+        "image": "IMG_5375.jpg",
+        "text": "{count} cards due! Chi has no idea what's coming for her"
+      },
+      {
+        "image": "IMG_5400.jpg",
+        "text": "Yikes — {count} cards waiting. These cards are really cutting into sink time"
+      },
+      {
+        "image": "IMG_5443.jpg",
+        "text": "{count} cards due today. Ba would rather jump in the pool again"
+      },
+      {
+        "image": "IMG_5452.jpg",
+        "text": "{count} cards on deck. Big stretch before we begin"
+      },
+      {
+        "image": "IMG_5458.jpg",
+        "text": "{count} cards due! Chi says Game On!"
+      }
+    ]
+  }
+}
