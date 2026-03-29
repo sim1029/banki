@@ -8,6 +8,7 @@ from aqt import gui_hooks, mw
 from aqt.qt import QTimer
 
 from .session import tracker
+from .sound import play_sound
 
 PAIRS_PATH = os.path.join(os.path.dirname(__file__), "pairs.json")
 IMAGES_DIR = os.path.join(os.path.dirname(__file__), "resources", "images")
@@ -29,7 +30,7 @@ def _resolve_image(relative_path: str) -> str:
 
 
 def _show_for_event(event_key: str, **fmt_kwargs) -> None:
-    """Pick a random predefined pair for event_key and show the popup."""
+    """Pick a random predefined pair for event_key, play its sound, and show the popup."""
     pairs = _load_pairs()
     options = pairs.get(event_key, [])
     if not options:
@@ -37,6 +38,7 @@ def _show_for_event(event_key: str, **fmt_kwargs) -> None:
     chosen = random.choice(options)
     image_path = _resolve_image(chosen["image"])
     text = chosen["text"].format(**fmt_kwargs)
+    play_sound(event_key)
     from .overlay import show_popup
     show_popup(image_path, text)
 

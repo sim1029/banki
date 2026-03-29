@@ -3,5 +3,6 @@
   "due_card_threshold": 100,
   "display_duration_ms": 5000,
   "session_end_popup": true,
-  "leech_popup": true
+  "leech_popup": true,
+  "sounds_enabled": true
 }

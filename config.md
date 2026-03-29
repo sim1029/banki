@@ -27,3 +27,9 @@ Default: `true`
 Whether to show a popup when a card becomes a leech.
 
 Default: `true`
+
+## sounds_enabled
+Whether to play sound effects alongside popups. Drop `.mp3` files into `resources/sounds/`
+following the naming convention in `resources/sounds/README.md`.
+
+Default: `true`
